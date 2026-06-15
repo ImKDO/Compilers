@@ -1,0 +1,33 @@
+// Lab 5: functions, recursion, closures
+
+fn factorial(n) {
+    if (n <= 1) {
+        return 1;
+    }
+    return n * factorial(n - 1);
+}
+
+fn fib(n) {
+    if (n <= 1) {
+        return n;
+    }
+    return fib(n - 1) + fib(n - 2);
+}
+
+print(factorial(10));
+print(fib(10));
+
+// Higher-order: function returning a counter
+fn makeCounter() {
+    let count = 0;
+    fn increment() {
+        count = count + 1;
+        return count;
+    }
+    return increment;
+}
+
+let counter = makeCounter();
+print(counter());
+print(counter());
+print(counter());

@@ -1,0 +1,5 @@
+// Lab 1 demo — just need to tokenize this
+let x = 42;
+let s = "hello world";
+let f = 3.14;
+let b = true;

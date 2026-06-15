@@ -1,0 +1,21 @@
+// Lab 6: constant folding and dead code elimination
+// These expressions will be folded at compile time:
+let a = 2 + 3 * 4;          // folds to 14
+let b = "hello" + " world"; // folds to "hello world"
+let c = 10 / 2 - 1;         // folds to 4
+
+print(a);
+print(b);
+print(c);
+
+// Dead code elimination: if(false) branch is removed
+if (false) {
+    print("this will never run");
+} else {
+    print("optimizer kept this branch");
+}
+
+// while(false) is eliminated entirely
+while (false) {
+    print("also never runs");
+}

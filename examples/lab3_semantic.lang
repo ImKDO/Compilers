@@ -1,0 +1,3 @@
+// Lab 3: semantic errors — undeclared variable and type mismatch
+let x = 10;
+print(y);

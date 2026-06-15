@@ -1,0 +1,20 @@
+// Lab 4: arithmetic, if, while, print
+let x = 10;
+let y = 3;
+print(x + y);
+print(x - y);
+print(x * y);
+print(x / y);
+print(x % y);
+
+if (x > y) {
+    print("x is greater");
+} else {
+    print("y is greater");
+}
+
+let i = 0;
+while (i < 5) {
+    print(i);
+    i = i + 1;
+}
